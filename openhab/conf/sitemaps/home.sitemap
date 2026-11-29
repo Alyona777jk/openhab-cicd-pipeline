@@ -1,0 +1,6 @@
+sitemap home label="Розумний дім" {
+    Frame label="Вітальня" {
+        Switch item=LivingRoom_Light
+        Text item=LivingRoom_Lux
+    }
+}

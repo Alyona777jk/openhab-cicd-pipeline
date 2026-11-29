@@ -1,0 +1,10 @@
+Bridge mqtt:broker:broker "Mosquitto Broker" [ host="localhost", port=1883, secure=false ] {
+    Thing topic living_light "Світильник вітальні" {
+        Channels:
+            Type switch : state "Стан" [ stateTopic="home/living/light/stat", commandTopic="home/living/light/cmnd" ]
+    }
+    Thing topic living_sensor "Датчик освітленості" {
+        Channels:
+            Type number : lux "Люкси" [ stateTopic="home/living/sensor/lux" ]
+    }
+}

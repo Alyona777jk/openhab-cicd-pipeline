@@ -1,0 +1,3 @@
+Group gLights "Освітлення" <light>
+Switch LivingRoom_Light "Світло у вітальні" <light> (gLights) { channel="mqtt:topic:broker:living_light:state" }
+Number LivingRoom_Lux "Освітленість [%.0f lx]" <sun> { channel="mqtt:topic:broker:living_sensor:lux" }

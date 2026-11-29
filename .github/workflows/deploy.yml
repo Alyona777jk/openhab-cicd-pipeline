@@ -1,0 +1,25 @@
+---
+name: 4. Continuous Delivery (Deploy)
+
+on:
+  workflow_run:
+    workflows: ["3. Docker Build & Security Scan"]
+    types:
+      - completed
+    branches: [main]
+
+jobs:
+  deploy-production:
+    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify Image & Simulate Rolling Update
+        run: |
+          echo "Deploying validated OpenHAB image: ghcr.io/${{ github.repository }}:latest"
+          echo "Step 1: Pulling new container image..."
+          echo "Step 2: Performing healthcheck on staging instance..."
+          echo "Step 3: Switching traffic (Rolling Update completed successfully)."

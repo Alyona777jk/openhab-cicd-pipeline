@@ -1,0 +1,8 @@
+rule "Auto Light On"
+when
+    Item LivingRoom_Lux changed
+then
+    if ((LivingRoom_Lux.state as Number) < 50 && LivingRoom_Light.state != ON) {
+        LivingRoom_Light.sendCommand(ON)
+    }
+end
