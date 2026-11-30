@@ -1,10 +1,5 @@
 # OpenHAB IoT CI/CD Pipeline
 
-![Validate](https://github.com/YOUR_USERNAME/YOUR_REPO/actions/workflows/validate.yml/badge.svg)
-![Tests](https://github.com/YOUR_USERNAME/YOUR_REPO/actions/workflows/test.yml/badge.svg)
-![Build & Scan](https://github.com/YOUR_USERNAME/YOUR_REPO/actions/workflows/build.yml/badge.svg)
-![Deploy](https://github.com/YOUR_USERNAME/YOUR_REPO/actions/workflows/deploy.yml/badge.svg)
-
 Автоматизований CI/CD пайплайн для валідації конфігурації розумного дому на базі **OpenHAB 4**, модульного та інтеграційного тестування правил, збірки захищеного Docker-образу та безперервної доставки.
 
 ## Архітектура Pipeline
